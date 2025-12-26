@@ -1,0 +1,263 @@
+{
+  "company": {
+    "name": "Indian Salt & Minerals by Namakwala Group",
+    "logo": "/assets/images/logo.png"
+  },
+  "navigation": [
+    {
+      "name": "About",
+      "href": "about"
+    },
+    {
+      "name": "Product",
+      "href": "product"
+    },
+    {
+      "name": "Our Brand",
+      "href": "brand"
+    },
+    {
+      "name": "Namakwala.com",
+      "href": "https://www.namakwala.com"
+    }
+  ],
+  "mainHero": {
+    "title": "Indian Salt & Minerals by ",
+    "subtitle": "NAMAKWALA Group",
+    "description": "Indian Salt & Minerals by Namakwala Group delivers premium-quality salt and mineral solutions for households and industries worldwide. With decades of expertise, advanced processing, and strict quality standards, we ensure purity, consistency, and reliability in every product.",
+    "img": "/assets/images/banner/banner-1.jpg",
+    "primaryAction": {
+      "text": "Visit Namakwala",
+      "href": "https://www.namakwala.com/"
+    },
+    "secondaryAction": {
+      "text": "Email us",
+      "href": "mailto:info@namakwala.com?subject=Indian Salt By Namakwala!"
+    }
+  },
+  "product": {
+    "title": "Indian Salt By Namakwala",
+    "items": [
+      {
+        "title": "Salt",
+        "description": "Salt is an essential mineral used daily in cooking, health, and industries. It enhances flavor, preserves food, and supports vital body functions through iodine and sodium.At home, salt is used for cleaning and simple remedies, while industries rely on it for agriculture, water treatment, and manufacturing.",
+        "img": "/assets/products/namakwala-salt.png",
+        "callToAction": {
+          "text": "View All Salt Product",
+          "href": "https://www.namakwala.com/salt"
+        }
+      },
+      {
+        "title": "Minerals",
+        "description": "Minerals are vital natural resources that power industries, infrastructure, and technological progress.They also support human health and sustainability, making them essential to modern life.",
+        "img": "/assets/products/namakwala-minerals.png",
+        "callToAction": {
+          "text": "View All Minerals Product",
+          "href": "https://www.namakwala.com/minerals"
+        }
+      }
+    ]
+  },
+  "about": {
+    "title": "About US ",
+    "subtitle": "Indian Salt by NAMAKWALA Group",
+    "description": "Indian Salt & Minerals is a proud part of the Namakwala Group, a trusted name with decades of expertise in salt and mineral processing. Driven by a commitment to purity, quality, and consistency, the group delivers reliable salt and mineral solutions for households, industries, and global markets.",
+    "callToAction": {
+      "text": "Read More...",
+      "href": "https://www.namakwala.com/about"
+    },
+    "items": [
+      {
+        "name": "Our Vision",
+        "description": "To become a global leader in salt and mineral solutions by blending rich tradition with modern innovation. We are committed to delivering sustainable, high-quality products that create lasting value for customers and partners worldwide.",
+        "icon": "/assets/icon/our-vision.svg"
+      },
+      {
+        "name": "Leadership",
+        "description": "Namakwala is guided by a seasoned leadership team with deep industry expertise and a future-focused mindset. Rooted in our founder’s values, we continuously innovate, expand our capabilities, and build strong global partnerships.",
+        "icon": "/assets/icon/leadership.svg"
+      },
+      {
+        "name": "Founder’s Legacy",
+        "description": "Founded by Late Shri Badrilal Lohia, a pioneer of consumer salt packs in India, Namakwala stands on a legacy of vision and integrity. His commitment to purity, quality, and trust remains the cornerstone of our success and continues to inspire our journey forward.",
+        "icon": "/assets/icon/founder.svg"
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Pricing",
+    "items": [
+      {
+        "name": "Free",
+        "price": "$0",
+        "priceDetails": "for one user",
+        "features": [
+          "1 user",
+          "Basic Support",
+          "1 GB of storage",
+          "Email support"
+        ]
+      },
+      {
+        "name": "Pro",
+        "price": "$15",
+        "priceDetails": "per user",
+
+        "features": [
+          "5 users",
+          "Priority Support",
+          "10 GB of storage",
+          "Phone and Email support"
+        ]
+      },
+      {
+        "name": "Enterprise",
+        "price": "$29",
+        "priceDetails": "per user",
+        "features": [
+          "50 users",
+          "24/7 Support",
+          "100 GB of storage",
+          "Phone and Email support"
+        ]
+      }
+    ]
+  },
+  "brand": {
+    "global-reach": [
+      {
+        "title": "Global Reach",
+        "description": "Celebrating India’s heritage and innovation, our brands deliver authentic quality, global recognition, and trusted excellence across diverse industries."
+      },
+      {
+        "reach": [
+          {
+            "count": "10+",
+            "title": "Quality Certifications"
+          },
+          {
+            "count": "110+",
+            "title": "Trusted Brands"
+          },
+          {
+            "count": "",
+            "title": "Years of Excellence"
+          },
+          {
+            "count": "21+",
+            "title": "Countries"
+          }
+        ]
+      }
+    ],
+    "certifications": {
+      "title": "Certifications",
+      "description": "",
+      "certification": [
+        {
+          "image": "/assets/certifications/namakwala_iso_9001.avif",
+          "title": "ISO 9001:2015",
+          "description": "Quality & Compliance Standards"
+        },
+        {
+          "image": "/assets/certifications/namakwala_iso_22000.avif",
+          "title": "ISO 22000",
+          "description": "Food Safety Assurance"
+        },
+        {
+          "image": "/assets/certifications/namakwala_haccp.avif",
+          "title": "Haccp",
+          "description": "Preventive Safety Control"
+        },
+        {
+          "image": "/assets/certifications/namakwala_halal.avif",
+          "title": "Halal",
+          "description": "awful & Permissible Standards"
+        },
+        {
+          "image": "/assets/certifications/namakwala_FSSAI.avif",
+          "title": "FSSAI",
+          "description": "Food Safety Standards"
+        },
+        {
+          "image": "/assets/certifications/namakwala_export_excellence.avif",
+          "title": "Export Excellence",
+          "description": "Recognized for Global Trade Performance"
+        },
+        {
+          "image": "/assets/certifications/namakwala_apeda.avif",
+          "title": "APEDA",
+          "description": "Agricultural & Processed Food Export Development Authority"
+        },
+        {
+          "image": "/assets/certifications/namakwala_fieo.avif",
+          "title": "FIEO",
+          "description": "Federation of Indian Export Organisations"
+        }
+      ]
+    },
+    "our-brand-promise": {
+      "title": "",
+      "description": "",
+      "brand": [
+        {
+          "image": "/assets/brands/brand_ocean.avif",
+          "title": "Ocean",
+          "description": ""
+        },
+        {
+          "image": "/assets/brands/brands_atulya.avif",
+          "title": "Atulya",
+          "description": ""
+        },
+        {
+          "image": "/assets/brands/brands_naturesa.avif",
+          "title": "Naturesa",
+          "description": ""
+        },
+        {
+          "image": "/assets/brands/brand_unistar.avif",
+          "title": "Unistar",
+          "description": ""
+        },
+        {
+          "image": "/assets/brands/brand_maa.avif",
+          "title": "Maa",
+          "description": ""
+        },
+        {
+          "image": "/assets/brands/brand_Indus.avif",
+          "title": "Indus",
+          "description": ""
+        }
+      ]
+    },
+    "sections": [
+      {
+        "name": "Something",
+        "href": "#",
+        "content": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English."
+      },
+      {
+        "name": "Something",
+        "href": "#",
+        "content": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English."
+      },
+      {
+        "name": "Something",
+        "href": "#",
+        "content": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English."
+      },
+      {
+        "name": "Something",
+        "href": "#",
+        "content": "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English."
+      }
+    ],
+    "socialMedia": {
+      "github": "https://github.com/issaafalkattan",
+      "twitter": "https://twitter.com/issaafkattan",
+      "linkedin": "https://www.linkedin.com/in/issaaf-kattan/"
+    }
+  }
+}
